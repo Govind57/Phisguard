@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishGuard - Email Phishing Detector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="nav">
+        <a href="index.html">Email Detector</a>
+        <a href="awareness.html">Phishing Awareness</a>
+    </div>
+
+    <h1>🛡️ PhishGuard</h1>
+    <h3>Email Phishing Detection System</h3>
+
+    <textarea
+        id="emailText"
+        placeholder="Paste suspicious email content here..."
+    ></textarea>
+
+    <button onclick="analyzeEmail()">
+        Analyze Email
+    </button>
+
+    <div class="progress-container">
+        <div id="progressBar"></div>
+    </div>
+
+    <div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
